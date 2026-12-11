@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>About | Productivity Page</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>About the Productivity Page</h1>
+
+        <p class="intro">
+            Hi, I'm <strong>Jacqueline Sapon Rodriguez</strong>,
+            and this is my personal productivity page.
+            I created it to help students stay organized,
+            manage their time, and build better habits.
+        </p>
+
+        <section class="project-detail">
+
+            <h2>What's Included?</h2>
+
+            <ul>
+                <li>A study log timer that tracks study time by class, day, and week.</li>
+                <li>A simple pixel-font timer.</li>
+                <li>A to-do list.</li>
+                <li>A habit tracker.</li>
+                <li>A gym tracker.</li>
+                <li>A finance tracker.</li>
+                <li>A journal entry page.</li>
+                <li>A spiritual page.</li>
+            </ul>
+
+        </section>
+
+        <!-- LinkedIn Profile Badge -->
+        <script src="https://platform.linkedin.com/badges/js/profile.js"
+                async defer type="text/javascript"></script>
+
+        <div class="badge-base LI-profile-badge"
+             data-locale="en_US"
+             data-size="large"
+             data-theme="light"
+             data-type="HORIZONTAL"
+             data-vanity="jacqueline-sapon-rodriguez"
+             data-version="v1">
+
+            <a class="badge-base__link LI-simple-link"
+               href="https://www.linkedin.com/in/jacqueline-sapon-rodriguez">
+                Jacqueline Sapon Rodriguez
+            </a>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
